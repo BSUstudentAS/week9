@@ -1,0 +1,125 @@
+*{
+    scroll-behavior: smooth;
+}
+.banner{
+    background-color: rgb(72, 72, 72);
+    background-image: url(giphy.gif);
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 150px 100px;
+    text-align: center;
+}
+.main a{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+    font-size: 80px;
+    text-decoration: none;
+}
+.second a{
+    color: white;
+    font-size: 40px;
+    font-family: "BPG Banner QuadroSquare Caps";
+    text-decoration: none;
+}
+.button{
+    width: 20%;
+    text-align: center;
+    background-color: aliceblue;
+    padding: 30px;
+    margin: auto;
+    border-radius: 10px;
+    font-family: "BPG Banner QuadroSquare Caps";
+}
+.button a{
+    color: black;
+    font-family:"BPG Banner QuadroSquare Caps" ;
+    text-decoration: none;
+    font-family: "BPG Banner QuadroSquare Caps";
+}
+.confDirect{
+    color: aqua;
+    font-size: 40px;
+    font-family: "BPG Banner QuadroSquare Caps";
+    text-align: center;
+}
+.menu{
+    text-align: center;
+    width: 30%;
+    margin: auto;
+}
+.menu ul li{
+    list-style-type: none;
+    padding: 10px;
+    background-color: rgb(116,177, 230);
+    margin: 10px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-family: "BPG Banner QuadroSquare Caps";
+}
+.menu ul li a:hover{
+    cursor: help;
+}
+.menu ul li:hover{
+    background-color: darkblue;
+    border-bottom-color: darkgray;
+    border-bottom-style: dashed;
+    border-bottom-width: 3px;
+}
+.wavy {
+    width: 30%;
+    color: aquamarine;
+    margin: auto;
+    border-shape: shape(from 0 calc(100% - 25px),curve to 2.94% calc(100% - 25px) with 1.96% calc(100% - 48px),curve to 4.9% calc(100% - 18.5px) with 3.92% calc(100% - 2px),curve to 6.86% calc(100% - 40px) with 5.88% calc(100% - 35px),curve to 8.82% calc(100% - 44px) with 7.84% calc(100% - 45px),curve to 10.78% calc(100% - 28.5px) with 9.8% calc(100% - 43px),curve to 12.75% calc(100% - 22px) with 11.76% calc(100% - 14px),curve to 14.71% calc(100% - 25px) with 13.73% calc(100% - 30px),curve to 16.67% calc(100% - 16.5px) with 15.69% calc(100% - 20px),curve to 18.63% calc(100% - 14px) with 17.65% calc(100% - 13px),curve to 20.59% calc(100% - 12px) with 19.61% calc(100% - 15px),curve to 22.55% calc(100% - 9px) with 21.57% calc(100% - 9px),curve to 24.51% calc(100% - 22.5px) with 23.53% calc(100% - 9px),curve to 26.47% calc(100% - 42.5px) with 25.49% calc(100% - 36px),curve to 28.43% calc(100% - 31.5px) with 27.45% calc(100% - 49px),curve to 30.39% calc(100% - 20.5px) with 29.41% calc(100% - 14px),curve to 32.35% calc(100% - 35.5px) with 31.37% calc(100% - 27px),curve to 34.31% calc(100% - 31.5px) with 33.33% calc(100% - 44px),curve to 36.27% calc(100% - 23.5px) with 35.29% calc(100% - 19px),curve to 38.24% calc(100% - 36px) with 37.25% calc(100% - 28px),curve to 40.2% calc(100% - 37px) with 39.22% calc(100% - 44px),curve to 42.16% calc(100% - 21px) with 41.18% calc(100% - 30px),curve to 44.12% calc(100% - 21.5px) with 43.14% calc(100% - 12px),curve to 46.08% calc(100% - 24.5px) with 45.1% calc(100% - 31px),curve to 48.04% calc(100% - 11px) with 47.06% calc(100% - 18px),curve to 50% calc(100% - 12.5px) with 49.02% calc(100% - 4px),curve to 51.96% calc(100% - 27.5px) with 50.98% calc(100% - 21px),curve to 53.92% calc(100% - 33.5px) with 52.94% calc(100% - 34px),curve to 55.88% calc(100% - 29px) with 54.9% calc(100% - 33px),curve to 57.84% calc(100% - 19px) with 56.86% calc(100% - 25px),curve to 59.8% calc(100% - 27.5px) with 58.82% calc(100% - 13px),curve to 61.76% calc(100% - 44.5px) with 60.78% calc(100% - 42px),curve to 63.73% calc(100% - 27.5px) with 62.75% calc(100% - 47px),curve to 65.69% calc(100% - 18px) with 64.71% calc(100% - 8px),curve to 67.65% calc(100% - 23.5px) with 66.67% calc(100% - 28px),curve to 69.61% calc(100% - 33.5px) with 68.63% calc(100% - 19px),curve to 71.57% calc(100% - 38px) with 70.59% calc(100% - 48px),curve to 73.53% calc(100% - 35px) with 72.55% calc(100% - 28px),curve to 75.49% calc(100% - 42.5px) with 74.51% calc(100% - 42px),curve to 77.45% calc(100% - 42.5px) with 76.47% calc(100% - 43px),curve to 79.41% calc(100% - 21.5px) with 78.43% calc(100% - 42px),curve to 81.37% calc(100% - 1.5px) with 80.39% calc(100% - 1px),curve to 83.33% calc(100% - 15px) with 82.35% calc(100% - 2px),curve to 85.29% calc(100% - 18px) with 84.31% calc(100% - 28px),curve to 87.25% calc(100% - 23px) with 86.27% calc(100% - 8px),curve to 89.22% calc(100% - 40px) with 88.24% calc(100% - 38px),curve to 91.18% calc(100% - 25px) with 90.2% calc(100% - 42px),curve to 93.14% calc(100% - 13px) with 92.16% calc(100% - 8px),curve to 95.1% calc(100% - 26.5px) with 94.12% calc(100% - 18px),curve to 97.06% calc(100% - 42px) with 96.08% calc(100% - 35px),curve to 100% calc(100% - 25px) with 98.04% calc(100% - 49px));
+    border: 8px solid;
+}
+.InfoBox{
+    width: 40%;
+    background-color: azure;
+    padding: 100px;
+    margin: auto;
+}
+.BoxTitle{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.BoxContent{
+    font-size: 30px;
+    font-family: consolas;
+    line-height: 45px;
+    text-align: justify;
+}
+footer{
+    text-align: center;
+}
+.regBox{
+    background-color: azure;
+    width: 40%;
+    padding: 100px;
+    margin: auto;
+}
+.regTitle{
+    color: aqua;
+    font-size: 30px;
+    font-family: "BPG Banner QuadroSquare Caps";
+    margin: auto;
+}
+.forma input[type=text], .forma input[type=password]{
+    width: 90%;
+    padding: 10px;
+    font-size: 20px;
+    color:green;
+}
+
+.formButton{
+    width: 40%;
+    background-color: rgb(248, 247, 247);
+    text-align: center;
+    padding: 30px;
+    margin:auto;
+    border-radius: 10px;
+    font-size: 30px;
+}
